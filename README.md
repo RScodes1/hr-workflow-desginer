@@ -422,7 +422,7 @@ interface SimulationResult {
 
 ## Future Enhancements
 
-1. **Database Integration**: Save workflows to PostgreSQL via Supabase
+1. **Database Integration**: Save workflows to Databases like MySQL 
 2. **User Authentication**: Multi-tenant support with user roles
 3. **Advanced Features**:
    - Conditional branches (if/else logic)
@@ -453,17 +453,3 @@ npm run test
 ```
 
 Test files should be colocated with components using `.test.ts` or `.test.tsx` suffix.
-
-## Browser Support
-
-- Chrome/Edge 90+
-- Firefox 88+
-- Safari 14+
-
-## License
-
-MIT
-
-## Author
-
-Built as a comprehensive HR Workflow Designer prototype demonstrating modern React architecture, state management, and component composition patterns.
